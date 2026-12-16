@@ -1,0 +1,55 @@
+name: Update Experience Years
+
+on:
+  schedule:
+    # Runs at 06:00 UTC on the 1st of every month
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-years:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Recalculate years of experience since Oct 2022
+        run: |
+          python3 - <<'PY'
+          import datetime, re
+
+          today = datetime.date.today()
+          years = today.year - 2022 - (0 if today.month >= 10 else 1)
+          years = max(1, years)
+          replacement = f"<!-- YEARS:START -->{years}+ years<!-- YEARS:END -->"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!-- YEARS:START -->.*?<!-- YEARS:END -->",
+              replacement,
+              content,
+              flags=re.DOTALL,
+          )
+
+          if updated != content:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(updated)
+              print(f"Updated README to {years}+ years")
+          else:
+              print(f"No change needed ({years}+ years)")
+          PY
+
+      - name: Commit updated README if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "chore: update dynamic years of experience"
+            git push
+          fi

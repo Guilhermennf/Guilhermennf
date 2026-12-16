@@ -1,72 +1,54 @@
-```
+```text
 > guilherme.nunes --whoami
 ```
 
-# Hey, I'm Guilherme 👋
+# Hey, I'm Guilherme Nunes 👋
 
-**Software Engineer**
+**Full-Stack Software Engineer** · <!-- YEARS:START -->4+ years<!-- YEARS:END --> shipping production web & mobile systems across **React, TypeScript, React Native, Java (Spring Boot), C#/.NET, and SQL**.
 
-3+ years building production web applications with React, TypeScript, and Node.js. Currently at FIEMG, where I accelerated feature delivery by 85% by operationalizing AI-assisted engineering workflows while keeping production quality standards.
-
-`📍 Belo Horizonte, MG - Brazil`
+📍 Belo Horizonte, Brazil (`UTC-3` · US & EU remote overlap) · 🌐 [Portfolio](https://guilhermenunesdev.vercel.app) · 💼 [LinkedIn](https://linkedin.com/in/guilhermennf)
 
 ---
 
-### `$ cat what-i-do.md`
+### `$ cat currently.md`
 
-- **Full-Stack Development** → React, TypeScript, Next.js on the frontend; Node.js and C#/.NET on the backend
-- **AI-Augmented Engineering** → Operationalizing Claude, GPT, GitHub Copilot, and Cursor into daily delivery workflows
-- **DevOps & Quality** → CI/CD pipelines, Git Flow, automated testing, and release controls with Azure DevOps
+- **FIEMG (Full-Stack Engineer):** Building two enterprise occupational health & training platforms serving **~100 client organizations**, **280+ active users**, **7,200+ active workers**, and **3,100+ completed trainings**
+  - Architected an async queue-based preview pipeline in **Java (Spring Boot)** for 80+ page ergonomic reports, eliminating synchronous request timeouts
+  - Resolved production offline-first **PouchDB/CouchDB** sync bugs (HTTP 401 refresh-token lifecycle), delivered **Microsoft Entra ID (SSO)** & RBAC, and standardized Dev/HMG/Prod CI/CD
+- **Previously @ CAPYS (3 yrs · promoted in 6 months):** Full-Stack web & mobile development on a **Real Estate CRM** using **C#/.NET, React, TypeScript, React Native, and MySQL** — including a third-party **WhatsApp integration (Cognito WhatsApp)**
+- **Postgraduate:** Distributed Software Architecture @ PUC Minas
+- **Workflow:** AI-assisted engineering (**Claude Code, Cursor, MCP**) backed by automated tests and human code review
 
 ---
 
 ### `$ cat tech-stack.json`
 
-**Frontend**
+**Frontend & Mobile**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat&logo=typescript&logoColor=3178C6)
-![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat&logo=next.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat&logo=javascript&logoColor=F7DF1E)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0a0a0a?style=flat&logo=tailwind-css&logoColor=06B6D4)
+![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0a0a0a?style=flat&logo=tailwindcss&logoColor=38B2AC)
 
-**Backend**
+**Backend, Data & Infra**
 
-![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=flat&logo=node.js&logoColor=339933)
-![.NET](https://img.shields.io/badge/.NET-0a0a0a?style=flat&logo=dotnet&logoColor=512BD4)
-![C#](https://img.shields.io/badge/C%23-0a0a0a?style=flat&logo=csharp&logoColor=239120)
+![Java](https://img.shields.io/badge/Java-0a0a0a?style=flat&logo=openjdk&logoColor=ED8B00)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0a0a0a?style=flat&logo=springboot&logoColor=6DB33F)
+![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-0a0a0a?style=flat&logo=dotnet&logoColor=512BD4)
+![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=flat&logo=nodedotjs&logoColor=339933)
 ![MySQL](https://img.shields.io/badge/MySQL-0a0a0a?style=flat&logo=mysql&logoColor=4479A1)
-
-**Tools & DevOps**
-
-![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat&logo=git&logoColor=F05032)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0a0a0a?style=flat&logo=azure-devops&logoColor=0078D7)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a0a0a?style=flat&logo=postgresql&logoColor=4169E1)
 ![Docker](https://img.shields.io/badge/Docker-0a0a0a?style=flat&logo=docker&logoColor=2496ED)
-![Vite](https://img.shields.io/badge/Vite-0a0a0a?style=flat&logo=vite&logoColor=646CFF)
-![Figma](https://img.shields.io/badge/Figma-0a0a0a?style=flat&logo=figma&logoColor=F24E1E)
-
-**AI & Productivity**
-
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-0a0a0a?style=flat&logo=github-copilot&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-0a0a0a?style=flat&logo=anthropic&logoColor=white)
-![Cursor](https://img.shields.io/badge/Cursor-0a0a0a?style=flat&logo=cursor&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0a0a0a?style=flat&logo=azuredevops&logoColor=0078D7)
 
 ---
 
-### `$ echo "Let's connect"`
+### `$ ls -la featured-projects/`
 
-[![Email](https://img.shields.io/badge/Email-0a0a0a?style=for-the-badge&logo=gmail&logoColor=00FF88)](mailto:guilhermenunesbh5@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=00FF88)](https://linkedin.com/in/guilhermennf)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0a0a0a?style=for-the-badge&logo=firefox-browser&logoColor=00FF88)](https://github.com/guilhermennf/my-portfolio)
-
----
-
-<sub>
-
-```
-> exit 0
-```
-
-💼 Open to opportunities — Software Engineer
-
-</sub>
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[OpenTools](https://github.com/Guilhermennf/opentools)** | Open-source, privacy-first bilingual (EN/PT) browser utilities | Next.js App Router, TypeScript, Turborepo, Cloudflare Workers, Vitest, Playwright |
+| **[bot-price-nunes](https://github.com/Guilhermennf/bot-price-nunes)** | Automated e-commerce price-drop validation pipeline + admin dashboard | Python, GitHub Actions CI, Gemini API, Supabase, Next.js, Vercel |
+| **[BrevBuy](https://github.com/Guilhermennf/BrevBuy)** | Full-stack purchasing & resale inventory/profit tracker | Next.js, TypeScript, Prisma ORM, PostgreSQL (Supabase), Tailwind CSS |
